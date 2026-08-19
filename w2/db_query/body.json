@@ -1,0 +1,5 @@
+{
+  "url": "mysql://root@localhost:3306/test_db",
+  "description": "test",
+  "db_type": "mysql"
+}
